@@ -14,6 +14,11 @@ The same platform, attacked and hardened. Ten known techniques, **each one run w
 
 `Kyverno` `Falco` `Cosign` `Trivy` `GitHub Actions`
 
+### [Realtime data pipeline](https://github.com/alexorrii10/realtime-data-pipeline)
+Every change in a PostgreSQL database reaches analytical tables in about a minute. Eight failures with over a million rows, and a row-by-row check that ended with **0 differences** after each one. The report also covers the bugs I found in my own tests.
+
+`Debezium` `Kafka` `Apache Iceberg` `Trino` `dbt` `Airflow`
+
 ### [What makes a film profitable?](https://github.com/alexorrii10/analisis-rentabilidad-cine)
 Analysis of 3,201 films: which patterns separate the ones that recover their budget (in Spanish).
 
@@ -21,4 +26,4 @@ Analysis of 3,201 films: which patterns separate the ones that recover their bud
 
 ## Tools I have used in these projects
 
-**Languages:** Python, SQL, Bash &nbsp;·&nbsp; **Infrastructure:** Kubernetes, Docker, Terraform, GitHub Actions &nbsp;·&nbsp; **Data:** PostgreSQL, pandas, Power BI
+**Languages:** Python, SQL, Bash &nbsp;·&nbsp; **Infrastructure:** Kubernetes, Docker, Terraform, GitHub Actions &nbsp;·&nbsp; **Data:** PostgreSQL, Kafka, dbt, Airflow, pandas, Power BI
