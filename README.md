@@ -15,7 +15,7 @@ The same platform, attacked and hardened. Ten known techniques, **each one run w
 `Kyverno` `Falco` `Cosign` `Trivy` `GitHub Actions`
 
 ### [Realtime data pipeline](https://github.com/alexorrii10/realtime-data-pipeline)
-Every change in a PostgreSQL database reaches analytical tables in about a minute. Eight failures with over a million rows, and a row-by-row check that ended with **0 differences** after each one. The report also covers the bugs I found in my own tests.
+Changes in a PostgreSQL database reach the tables behind a dashboard in about 5 minutes, 95 % of them in under 10. Eight failures with over a million rows, and a row-by-row check that ended with **0 differences** after each one. The report also covers the bugs I found in my own tests.
 
 `Debezium` `Kafka` `Apache Iceberg` `Trino` `dbt` `Airflow`
 
